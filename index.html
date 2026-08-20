@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduSmart Pro - Enterprise Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand-header">
+                <i class="fa-solid fa-graduation-cap brand-icon"></i>
+                <div>
+                    <h2>EduSmart Pro</h2>
+                    <span class="version-tag">v2.5 Enterprise</span>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#dashboard" class="nav-item active"><i class="fa-solid fa-chart-pie"></i> <span>Dashboard (ዋና ገጽ)</span></a>
+                <a href="#students" class="nav-item"><i class="fa-solid fa-user-graduate"></i> <span>የተማሪዎች መዝገብ</span></a>
+                <a href="#attendance" class="nav-item"><i class="fa-solid fa-calendar-check"></i> <span>የመገኘት መከታተያ</span></a>
+                <a href="#grades" class="nav-item"><i class="fa-solid fa-file-pen"></i> <span>የውጤት መዝገብ (Grades)</span></a>
+                <a href="#finance" class="nav-item"><i class="fa-solid fa-wallet"></i> <span>የክፍያና ፋይናንስ</span></a>
+                <a href="#schedule" class="nav-item"><i class="fa-solid fa-clock"></i> <span>የክፍል ፕሮግራም</span></a>
+                <a href="#teachers" class="nav-item"><i class="fa-solid fa-chalkboard-user"></i> <span>የመምህራን መረጃ</span></a>
+                <a href="#settings" class="nav-item"><i class="fa-solid fa-sliders"></i> <span>ሲስተም ማስተካከያ</span></a>
+            </nav>
+
+            <div class="developer-card">
+                <img src="7d28d0a6ae01f35ea88fd5a047b59e38.png" alt="አብዱል መጅድ ቶፍቅ" class="dev-img">
+                <div class="dev-info">
+                    <h4>አብዱል መጅድ ቶፍቅ</h4>
+                    <p>Lead System Engineer</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Top Navigation Bar -->
+            <header class="top-nav">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="ተማሪ፣ መምህር ወይም የትምህርት ዘገባ በስም ፈልግ...">
+                </div>
+                <div class="top-actions">
+                    <button class="icon-btn" title="Notifications"><i class="fa-regular fa-bell"></i><span class="dot"></span></button>
+                    <button class="icon-btn" title="Messages"><i class="fa-regular fa-envelope"></i></button>
+                    <div class="admin-profile">
+                        <img src="7d28d0a6ae01f35ea88fd5a047b59e38.png" alt="አብዱል መጅድ ቶፍቅ" class="user-avatar">
+                        <div class="user-details">
+                            <span class="name">አብዱል መጅድ ቶፍቅ</span>
+                            <span class="role">System Administrator</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Quick Overview Cards -->
+            <section class="stats-container">
+                <div class="stat-box blue">
+                    <div class="icon"><i class="fa-solid fa-users"></i></div>
+                    <div class="info">
+                        <h3>ጠቅላላ ተማሪዎች</h3>
+                        <p class="val">2,480</p>
+                        <span class="sub text-success"><i class="fa-solid fa-arrow-up"></i> +12% በዚህ ወር</span>
+                    </div>
+                </div>
+                <div class="stat-box green">
+                    <div class="icon"><i class="fa-solid fa-user-tie"></i></div>
+                    <div class="info">
+                        <h3>የመምህራን ብዛት</h3>
+                        <p class="val">112</p>
+                        <span class="sub">በሙሉ ስራ ላይ</span>
+                    </div>
+                </div>
+                <div class="stat-box purple">
+                    <div class="icon"><i class="fa-solid fa-money-check-dollar"></i></div>
+                    <div class="info">
+                        <h3>የተሰበሰበ ክፍያ</h3>
+                        <p class="val">98.5%</p>
+                        <span class="sub text-success">የበጀት ዓመቱ ሂሳብ</span>
+                    </div>
+                </div>
+                <div class="stat-box orange">
+                    <div class="icon"><i class="fa-solid fa-user-clock"></i></div>
+                    <div class="info">
+                        <h3>የዛሬ የመገኘት መጠን</h3>
+                        <p class="val">96.4%</p>
+                        <span class="sub text-warning">42 ተማሪዎች ቀርተዋል</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- System Modules Grid -->
+            <section class="modules-grid">
+                <!-- Module 1: Student Directory -->
+                <div class="content-card wide">
+                    <div class="card-header">
+                        <div>
+                            <h2><i class="fa-solid fa-address-book"></i> የተማሪዎች ዋና መዝገብ (Student Directory)</h2>
+                            <p>በቅርቡ የተመዘገቡና አክቲቭ የሆኑ ተማሪዎች ዝርዝር</p>
+                        </div>
+                        <button class="btn btn-primary"><i class="fa-solid fa-user-plus"></i> አዲስ ተማሪ መዝግብ</button>
+                    </div>
+
+                    <div class="table-wrapper">
+                        <table class="custom-table">
+                            <thead>
+                                <tr>
+                                    <th>ፕሮፋይል</th>
+                                    <th>የተማሪ ስም</th>
+                                    <th>መታወቂያ (ID)</th>
+                                    <th>ክፍል</th>
+                                    <th>የወላጅ ስልክ</th>
+                                    <th>የክፍያ ሁኔታ</th>
+                                    <th>ሁኔታ</th>
+                                    <th>ተግባራት</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="featured-row">
+                                    <td><img src="7d28d0a6ae01f35ea88fd5a047b59e38.png" class="table-img" alt="አብዱል መጅድ"></td>
+                                    <td><strong>አብዱል መጅድ ቶፍቅ</strong></td>
+                                    <td><span class="code-tag">#ST-2026-01</span></td>
+                                    <td>Grade 12 - Natural</td>
+                                    <td>+251 911 000 000</td>
+                                    <td><span class="status-pill paid">ተከፍሏል</span></td>
+                                    <td><span class="badge active">Active</span></td>
+                                    <td>
+                                        <button class="act-btn"><i class="fa-solid fa-eye"></i></button>
+                                        <button class="act-btn"><i class="fa-solid fa-pen"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><img src="7d28d0a6ae01f35ea88fd5a047b59e38.png" class="table-img" alt="ተማሪ"></td>
+                                    <td>ሰለሞን አለሙ</td>
+                                    <td><span class="code-tag">#ST-2026-02</span></td>
+                                    <td>Grade 11 - Social</td>
+                                    <td>+251 922 111 222</td>
+                                    <td><span class="status-pill paid">ተከፍሏል</span></td>
+                                    <td><span class="badge active">Active</span></td>
+                                    <td>
+                                        <button class="act-btn"><i class="fa-solid fa-eye"></i></button>
+                                        <button class="act-btn"><i class="fa-solid fa-pen"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><img src="7d28d0a6ae01f35ea88fd5a047b59e38.png" class="table-img" alt="ተማሪ"></td>
+                                    <td>ሀና ጌታቸው</td>
+                                    <td><span class="code-tag">#ST-2026-03</span></td>
+                                    <td>Grade 10 - Section A</td>
+                                    <td>+251 933 444 555</td>
+                                    <td><span class="status-pill pending">ያልተከፈለ</span></td>
+                                    <td><span class="badge pending">Pending</span></td>
+                                    <td>
+                                        <button class="act-btn"><i class="fa-solid fa-eye"></i></button>
+                                        <button class="act-btn"><i class="fa-solid fa-pen"></i></button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Module 2: System Features & Developer Info -->
+                <div class="content-card side-card">
+                    <div class="dev-banner">
+                        <img src="7d28d0a6ae01f35ea88fd5a047b59e38.png" alt="አብዱል መጅድ ቶፍቅ" class="banner-photo">
+                        <h3>አብዱል መጅድ ቶፍቅ</h3>
+                        <p class="role-text">Lead Full-Stack Web Architect</p>
+                    </div>
+                    <div class="system-highlights">
+                        <h4><i class="fa-solid fa-star text-warning"></i> የሲስተሙ ዋና ዋና ባህሪያት</h4>
+                        <ul class="feat-list">
+                            <li><i class="fa-solid fa-check-double text-success"></i> የተማሪዎች ሙሉ ዲጂታል ፋይል</li>
+                            <li><i class="fa-solid fa-check-double text-success"></i> የፈተና ውጤት እና ሪፖርት ካርድ</li>
+                            <li><i class="fa-solid fa-check-double text-success"></i> አውቶማቲክ የክፍያ ደረሰኝ ሰነድ</li>
+                            <li><i class="fa-solid fa-check-double text-success"></i> ለወላጆች የኤስኤምኤስ (SMS) መልእክት</li>
+                            <li><i class="fa-solid fa-check-double text-success"></i> ለስልክ እና ኮምፒውተር ተስማሚ</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
